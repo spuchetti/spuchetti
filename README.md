@@ -4,7 +4,7 @@
   <a href="https://www.linkedin.com/in/spuchetti">LinkedIn</a>
 </p>
 
-Estudio en la Universidad Nacional de Entre Ríos. Desarrollo aplicaciones web, APIs y mobile, desde el modelo de datos hasta el despliegue.
+Soy Técnico en Desarrollo Web, egresado en la Universidad Nacional de Entre Ríos. Desarrollo aplicaciones web, APIs y mobile, desde el modelo de datos hasta el despliegue.
 
 TypeScript es el lenguaje con el que más trabajo: NestJS y Angular en sistemas web, React Native con Expo en mobile. Para APIs livianas y procesos que corren solos uso Python.
 
